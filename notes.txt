@@ -1,0 +1,29 @@
+Megamp Internship Technical Task — Software Notes
+==================================================
+
+1. What I Would Add With More Time
+----------------------------------
+- Backend & Persistence Integration:
+  Connect the dashboard to the proposed Azure App Service REST API and
+  PostgreSQL database, with optimistic UI updates and proper error handling.
+- Role-Based Authentication:
+  Add staff login (JWT / Entra ID) so Support Staff can raise claims,
+  Technicians can move claims to Inspection, and Warranty Managers can
+  Approve or Reject them.
+- Claim Detail Drawer & Audit Log:
+  Clicking a claim row would open a side panel showing battery manufacture
+  date, warranty eligibility check, technician voltage/capacity test notes,
+  uploaded failure photos, and the full status change timeline.
+- Create New Claim & Export:
+  Add a modal form to register new claims with serial number validation,
+  plus CSV export and column sorting (by date, city, or status).
+- Automated Testing:
+  Add unit tests for status transition rules and end-to-end browser tests
+  (Playwright) covering search, status filtering, and card count updates.
+
+2. AI Tools Used
+----------------
+- Google Antigravity AI coding assistant (Gemini) was used to help scaffold
+  the dashboard layout, clean vanilla JavaScript state management, and
+  one-page backend architecture proposal, followed by manual review and
+  browser verification of all requirements.
